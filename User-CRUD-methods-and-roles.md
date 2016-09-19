@@ -4,7 +4,7 @@
 POST
 
 ####Method name:
-users/register/{params}
+users/authorize/{params}
 
 
 ####Params:
@@ -27,13 +27,13 @@ users/register/{params}
 
 
 ####Params:
-adminId,
-adminToken,
+admin_id,
+admin_token,
 login,
 password,
 email,
-firstName,
-secondName,
+first_name,
+second_name,
 ...
 
 ####Result:
@@ -47,8 +47,8 @@ secondName,
  response body: (empty)  
 
 ####Comments:
-adminId - id of admin that creating new user  
-adminToken - token of admin  
+admin_id - id of admin that creating new user  
+admin_token - token of admin  
 
 
 ###Update user
@@ -61,8 +61,8 @@ users/update/{params}
 
 ####Params:
 
-adminId,
-adminToken,
+admin_id,
+admin_token,
 login,
 password,
 email,
@@ -81,8 +81,8 @@ secondName,
  response body: (empty)  
 
 ####Comments:
-adminId - id of admin that updating new user  
-adminToken - token of admin  
+admin_id - id of admin that updating new user  
+admin_token - token of admin  
 
 ###Delete user
 
@@ -93,9 +93,9 @@ POST
 users/update/{params}
 
 ####Params:
-adminId,
-adminToken,
-userId
+admin_id,
+admin_token,
+user_id
 
 ####Result:
 * success: response(200)   
@@ -108,8 +108,8 @@ userId
  response body: (empty)  
 
 ####Comments:
-adminId - id of admin that deleting user  
-adminToken - token of admin  
+admin_id - id of admin that deleting user  
+admin_token - token of admin  
 
 ###Get user info
 
@@ -120,13 +120,13 @@ POST
 users/getInfo/{params}
 
 ####Params:
-adminId,
-adminToken,
-userId
+admin_id,
+admin_token,
+user_id
 
 ####Result:
 * success: response(200)   
- response body: json object with user info
+ response body: json object with user info  
 * failure: response(400)  
  response body: (empty)  
 * wrong token or expired: response(401)  
@@ -135,8 +135,8 @@ userId
  response body: (empty)  
 
 ####Comments:
-adminId - id of admin that requesting user info
-adminToken - token of admin  
+admin_id - id of admin that requesting user info  
+admin_token - token of admin  
 
 ###Get user info
 
@@ -147,12 +147,12 @@ POST
 users/getInfo/{params}
 
 ####Params:
-userId,
+user_id,
 userToken
 
 ####Result:
 * success: response(200)   
- response body: json object with user info
+ response body: json object with user info  
 * failure: response(400)  
  response body: (empty)  
 * wrong token or expired: response(401)  
