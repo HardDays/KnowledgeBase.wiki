@@ -1,4 +1,8 @@
 ##Add article
+
+###Method name:
+addArticle
+
 ###Params:
 token, 
 title,
