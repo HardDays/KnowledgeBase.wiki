@@ -12,7 +12,9 @@ user_id,
 image,
 image_name 
 ####Comment:  
-**image** - standard filestream from form  
+**image** - standard filestream from form 
+####Result:  
+path to image 
 ___
 ###Get image path by id
 ####Request method:
