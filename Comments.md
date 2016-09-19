@@ -9,6 +9,7 @@ comments/add/{params}
 ####Params:
 user_id,
 user_token,
+article_id,
 comment,
 text
 
