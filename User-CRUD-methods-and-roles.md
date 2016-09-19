@@ -6,11 +6,16 @@ PUT
 ####Method name:
 users/register/{params}
 
+<details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   A1: JavaScript 
+</details>
+
 ####Params:
-    *login,
-    *password,
-    *email,
-    *firstName,
+login,
+password,
+email,
+firstName,
 secondName,
 ...,
 adminId,
