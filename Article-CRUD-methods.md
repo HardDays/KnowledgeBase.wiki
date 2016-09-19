@@ -42,10 +42,25 @@ ___
 PUT
 ####Method name:
 articles/getArticle/{params}
-####Params:  
+####Params: 
+token,
+user_id
 article_id  
 ####Result:
 title,
 body, 
 author_id, 
-parent_article_id,
+parent_article_id
+___
+###Get article children
+Return all first-level children of article
+####Request method:
+GET
+####Method name:
+articles/getArticleChildren/{params}
+####Params:  
+token,
+user_id
+article_id
+####Result:
+list of *#getArticle* results
