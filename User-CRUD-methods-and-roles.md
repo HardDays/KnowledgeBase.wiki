@@ -347,11 +347,12 @@ users/find/{params}
 
 ####Params:
 admin_id,
-admin_token
+admin_token,
+user_login
 
 ####Result:
 * success: response(200)   
- response body: user id
+ response body: json object with user info
 * failure: response(400)  
  response body: (empty)  
 * wrong token or expired: response(401)  
