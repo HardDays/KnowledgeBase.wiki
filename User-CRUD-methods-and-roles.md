@@ -1,4 +1,4 @@
-[Update](#update user)
+[Update](#update)
 
 ###Register
 
@@ -30,7 +30,7 @@ adminId - id of admin that creating new user
 adminToken - token of admin  
 
 
-#Update user
+#Update
 
 ####Request method:
 PUT
