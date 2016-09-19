@@ -360,5 +360,5 @@ admin_token
  response body: (empty)  
 
 ####Comments:
-admin_id - id of admin that finding user
+admin_id - id of admin that finding user  
 admin_token - token of admin  
