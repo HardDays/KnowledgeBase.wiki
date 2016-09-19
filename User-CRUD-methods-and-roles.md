@@ -290,7 +290,7 @@ section_id
 admin_id - id of admin that requesting creating roles  
 admin_token - token of admin  
 
-###Get sectiom permissions
+###Get section permissions
 
 ####Request method:
 POST
