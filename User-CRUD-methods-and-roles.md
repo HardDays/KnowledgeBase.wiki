@@ -1,3 +1,5 @@
+<details> 
+  <summary>Register</summary>
 ###Register
 
 ####Request method:
@@ -6,10 +8,6 @@ PUT
 ####Method name:
 users/register/{params}
 
-<details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   A1: JavaScript 
-</details>
 
 ####Params:
 login,
@@ -30,6 +28,9 @@ failure: response(400)
 ####Comments:
 adminId - id of admin that creating new user  
 adminToken - token of admin  
+
+</details>
+
 
 ###Update user
 
