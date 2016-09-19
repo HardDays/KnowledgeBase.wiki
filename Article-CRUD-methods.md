@@ -1,11 +1,8 @@
 ##Add article
-
 ###Request method:
 PUT
-
 ###Method name:
 articles/addArticle/{params}
-
 ###Params:
 token, 
 title,
