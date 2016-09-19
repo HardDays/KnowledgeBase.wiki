@@ -1,9 +1,9 @@
 ##Add article
-###Request method:
+####Request method:
 PUT
-###Method name:
+####Method name:
 articles/addArticle/{params}
-###Params:
+####Params:
 token, 
 title,
 body, 
@@ -11,7 +11,7 @@ authorId,
 parentArticleId,
 lifeTime,
 isSection,
-###Result:
+####Result:
 success: response(201)   
  response body: (empty)  
 failure: response(400)  
