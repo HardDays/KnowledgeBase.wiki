@@ -1,3 +1,5 @@
+[Update](###Update user)
+
 ###Register
 
 ####Request method:
