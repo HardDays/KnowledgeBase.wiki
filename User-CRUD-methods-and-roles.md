@@ -7,10 +7,10 @@ PUT
 users/register/{params}
 
 ####Params:
-login,
-password,
-email,
-firstName,
+*login,
+*password,
+*email,
+*firstName,
 secondName,
 ...,
 adminId,
