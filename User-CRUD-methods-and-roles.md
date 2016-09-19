@@ -14,7 +14,7 @@ password
 ####Result:
 * success: response(200)   
  response body: token  
-* failure: response(400)  
+* wrong login or password: response(400)  
  response body (empty)  
 
 ###Register
@@ -40,6 +40,8 @@ secondName,
 * success: response(200)   
  response body: (empty)  
 * failure: response(400)  
+ response body (empty)  
+* wrong token or expired: response(401)  
  response body (empty)  
 * no permissions: response(403)  
  response body (empty)  
@@ -73,6 +75,8 @@ secondName,
  response body: (empty)  
 * failure: response(400)  
  response body (empty)  
+* wrong token or expired: response(401)  
+ response body (empty)  
 * no permissions: response(403)  
  response body (empty)  
 
@@ -97,6 +101,8 @@ userId
 * success: response(200)   
  response body: (empty)  
 * failure: response(400)  
+ response body (empty)  
+* wrong token or expired: response(401)  
  response body (empty)  
 * no permissions: response(403)  
  response body (empty)  
