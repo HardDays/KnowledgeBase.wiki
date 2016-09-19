@@ -1,7 +1,3 @@
-<details> 
-  <summary>Register</summary>
-sdsdds
-</details>
 ###Register
 
 ####Request method:
