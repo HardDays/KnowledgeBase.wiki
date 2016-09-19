@@ -337,7 +337,7 @@ admin_token
 admin_id - id of admin that requesting user list
 admin_token - token of admin  
 
-###Get user list
+###Find user
 
 ####Request method:
 POST
