@@ -311,32 +311,6 @@ section_id
 * wrong token or expired: response(401)  
  response body: (empty)  
 
-###Get user list
-
-####Request method:
-POST
-
-####Method name:
-users/get_list/{params}
-
-####Params:
-admin_id,
-admin_token
-
-####Result:
-* success: response(200)   
- response body: json object with list of users
-* failure: response(400)  
- response body: (empty)  
-* wrong token or expired: response(401)  
- response body: (empty)  
-* no permissions: response(403)  
- response body: (empty)  
-
-####Comments:
-admin_id - id of admin that requesting user list
-admin_token - token of admin  
-
 ###Find user
 
 ####Request method:
