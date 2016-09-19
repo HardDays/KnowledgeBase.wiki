@@ -1,6 +1,6 @@
 ##Article CRUD
 Articles are tree-like structured. Any article can be section. If you delete article that has children all subtree will be deleted. (example: if you delete section, all articles from this section will be deleted too).
-
+___
 ###Add article
 ####Request method:
 PUT
@@ -18,7 +18,7 @@ is_section.
 **parent_article_id** - id of previous article in tree structure  
 **archivation_time**  - timestamp, when article should be moved to archive  
 **is_section**        - is this article section or not  
-
+___
 ###Delete article
 ####Request method:
 DELETE
@@ -26,7 +26,7 @@ DELETE
 articles/deleteArticle/{params}
 ####Params:
 article_id
-
+___
 ###Update Article
 ####Request method:
 PUT
@@ -35,7 +35,7 @@ articles/updateArticle/{params}
 ####Params:  
 *The same as in*
 **addArticle**
-
+___
 ###Get Article
 ###UpdateArticle
 ####Request method:
