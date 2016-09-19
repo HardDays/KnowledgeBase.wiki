@@ -117,7 +117,7 @@ admin_token - token of admin
 POST
 
 ####Method name:
-users/getInfo/{params}
+users/get_info/{params}
 
 ####Params:
 admin_id,
@@ -144,11 +144,11 @@ admin_token - token of admin
 POST
 
 ####Method name:
-users/getInfo/{params}
+users/get_info/{params}
 
 ####Params:
 user_id,
-userToken
+user_token
 
 ####Result:
 * success: response(200)   
@@ -157,5 +157,157 @@ userToken
  response body: (empty)  
 * wrong token or expired: response(401)  
  response body: (empty)  
+
+###Assign global role
+
+####Request method:
+POST
+
+####Method name:
+users/assign_global_role/{params}
+
+####Params:
+admin_id,
+admin_token,
+user_id,
+role_id
+
+####Result:
+* success: response(200)   
+ response body: (empty) 
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+* no permissions: response(403)  
+ response body: (empty)  
+
+####Comments:
+admin_id - id of admin that requesting user info  
+admin_token - token of admin  
+
+###Assign section role
+
+####Request method:
+POST
+
+####Method name:
+users/assign_section_role/{params}
+
+####Params:
+admin_id,
+admin_token,
+user_id,
+section_id,
+role_id
+
+####Result:
+* success: response(200)   
+ response body: (empty) 
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+* no permissions: response(403)  
+ response body: (empty)  
+
+####Comments:
+admin_id - id of admin that requesting user info  
+admin_token - token of admin  
+
+###Get global permissions
+
+####Request method:
+POST
+
+####Method name:
+users/get_global_permissions/{params}
+
+####Params:
+admin_id,
+admin_token,
+user_id
+
+####Result:
+* success: response(200)   
+ response body: json object with list of global permissions
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+* no permissions: response(403)  
+ response body: (empty)  
+
+####Comments:
+admin_id - id of admin that requesting user info  
+admin_token - token of admin  
+
+###Get global permissions
+
+####Request method:
+POST
+
+####Method name:
+users/get_global_permissions/{params}
+
+####Params:
+user_id,
+user_token
+
+####Result:
+* success: response(200)   
+ response body: json object with list of global permissions
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+
+###Get section permissions
+
+####Request method:
+POST
+
+####Method name:
+users/get_section_permissions/{params}
+
+####Params:
+admin_id,
+admin_token,
+user_id,
+section_id
+
+####Result:
+* success: response(200)   
+ response body: json object with list of section permissions
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+* no permissions: response(403)  
+ response body: (empty)  
+
+####Comments:
+admin_id - id of admin that requesting user info  
+admin_token - token of admin  
+
+####Request method:
+POST
+
+####Method name:
+users/get_section_permissions/{params}
+
+####Params:
+user_id,
+user_token,
+section_id
+
+####Result:
+* success: response(200)   
+ response body: json object with list of section permissions
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+
 
 
