@@ -1,3 +1,21 @@
+###Authorize
+
+####Request method:
+POST
+
+####Method name:
+users/register/{params}
+
+
+####Params:
+login,
+password
+
+####Result:
+* success: response(200)   
+ response body: token  
+* failure: response(400)  
+ response body (empty)  
 
 ###Register
 
@@ -19,12 +37,12 @@ secondName,
 ...
 
 ####Result:
-success: response(201)   
+* success: response(200)   
  response body: (empty)  
-failure: response(400)  
+* failure: response(400)  
  response body (empty)  
-no permissions: response(403)  
- response body (emppty)  
+* no permissions: response(403)  
+ response body (empty)  
 
 ####Comments:
 adminId - id of admin that creating new user  
@@ -51,12 +69,12 @@ secondName,
 ...
 
 ####Result:
-success: response(200)   
+* success: response(200)   
  response body: (empty)  
-failure: response(400)  
+* failure: response(400)  
  response body (empty)  
-no permissions: response(403)  
- response body (emppty)  
+* no permissions: response(403)  
+ response body (empty)  
 
 ####Comments:
 adminId - id of admin that updating new user  
@@ -81,7 +99,7 @@ userId
 * failure: response(400)  
  response body (empty)  
 * no permissions: response(403)  
- response body (emppty)  
+ response body (empty)  
 
 ####Comments:
 adminId - id of admin that deleting user  
