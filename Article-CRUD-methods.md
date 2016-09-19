@@ -27,9 +27,25 @@ articles/deleteArticle/{params}
 ####Params:
 article_id
 
-###UpdateArticle
+###Update Article
 ####Request method:
 PUT
 ####Method name:
 articles/updateArticle/{params}  
-*The same as in * **addArticle**
+####Params:  
+*The same as in*
+**addArticle**
+
+###Get Article
+###UpdateArticle
+####Request method:
+PUT
+####Method name:
+articles/getArticle/{params}
+####Params:  
+article_id  
+####Result:
+title,
+body, 
+author_id, 
+parent_article_id,
