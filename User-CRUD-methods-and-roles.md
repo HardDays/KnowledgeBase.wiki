@@ -183,7 +183,7 @@ role_id
  response body: (empty)  
 
 ####Comments:
-admin_id - id of admin that requesting user info  
+admin_id - id of admin that creating user role  
 admin_token - token of admin  
 
 ###Assign section role
@@ -212,7 +212,7 @@ role_id
  response body: (empty)  
 
 ####Comments:
-admin_id - id of admin that requesting user info  
+admin_id - id of admin that creating user role  
 admin_token - token of admin  
 
 ###Get global permissions
@@ -239,7 +239,7 @@ user_id
  response body: (empty)  
 
 ####Comments:
-admin_id - id of admin that requesting user info  
+admin_id - id of admin that creating global role 
 admin_token - token of admin  
 
 ###Get global permissions
@@ -287,8 +287,10 @@ section_id
  response body: (empty)  
 
 ####Comments:
-admin_id - id of admin that requesting user info  
+admin_id - id of admin that requesting creating roles  
 admin_token - token of admin  
+
+###Get sectiom permissions
 
 ####Request method:
 POST
@@ -309,5 +311,54 @@ section_id
 * wrong token or expired: response(401)  
  response body: (empty)  
 
+###Get user list
 
+####Request method:
+POST
 
+####Method name:
+users/get_list/{params}
+
+####Params:
+admin_id,
+admin_token
+
+####Result:
+* success: response(200)   
+ response body: json object with list of users
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+* no permissions: response(403)  
+ response body: (empty)  
+
+####Comments:
+admin_id - id of admin that requesting user list
+admin_token - token of admin  
+
+###Get user list
+
+####Request method:
+POST
+
+####Method name:
+users/find/{params}
+
+####Params:
+admin_id,
+admin_token
+
+####Result:
+* success: response(200)   
+ response body: user id
+* failure: response(400)  
+ response body: (empty)  
+* wrong token or expired: response(401)  
+ response body: (empty)  
+* no permissions: response(403)  
+ response body: (empty)  
+
+####Comments:
+admin_id - id of admin that finding user
+admin_token - token of admin  
