@@ -77,11 +77,11 @@ userId
 
 ####Result:
 * success: response(200)   
-* response body: (empty)  
+ response body: (empty)  
 * failure: response(400)  
-* response body (empty)  
+ response body (empty)  
 * no permissions: response(403)  
-* response body (emppty)  
+ response body (emppty)  
 
 ####Comments:
 adminId - id of admin that deleting user  
