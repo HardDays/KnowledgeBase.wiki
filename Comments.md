@@ -48,7 +48,7 @@ user_token,
 * no permissions: response(403)  
  response body: (empty)  
 
-###Add comment
+###Delete 
 
 ####Request method:
 PUT
