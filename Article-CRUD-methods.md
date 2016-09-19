@@ -63,4 +63,18 @@ token,
 user_id
 article_id
 ####Result:
-list of *#getArticle* results
+list of *getArticle* results
+___
+###Get article children
+Return all first-level children of article
+####Request method:
+GET
+####Method name:
+articles/getSections/{params}
+####Params:  
+token,
+user_id
+level
+####Result:
+list of *getArticle* results  
+Each article is section according to tree-like structure
