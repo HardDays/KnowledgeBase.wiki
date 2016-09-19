@@ -1,12 +1,12 @@
-##Register
+###Register
 
-###Request method:
+####Request method:
 PUT
 
-###Method name:
+####Method name:
 users/register/{params}
 
-###Params:
+####Params:
 login,
 password,
 email,
@@ -16,12 +16,40 @@ secondName,
 adminId,
 adminToken
 
-###Result:
+####Result:
 success: response(201)   
  response body: (empty)  
 failure: response(400)  
  response body (empty)  
 
-###Comment:
-adminId - id of admin that creates new user  
+####Comments:
+adminId - id of admin that creating new user  
+adminToken - token of admin  
+
+###Update user
+
+####Request method:
+PUT
+
+####Method name:
+users/update/{params}
+
+####Params:
+login,
+password,
+email,
+firstName,
+secondName,
+...,
+adminId,
+adminToken
+
+####Result:
+success: response(201)   
+ response body: (empty)  
+failure: response(400)  
+ response body (empty)  
+
+####Comments:
+adminId - id of admin that updating new user  
 adminToken - token of admin  
