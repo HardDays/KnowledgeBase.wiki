@@ -1,4 +1,4 @@
-[Update](###Update user)
+[Update](#Update user)
 
 ###Register
 
