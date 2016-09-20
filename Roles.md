@@ -20,6 +20,9 @@ admin_token
 * no permissions: response(403)  
  response body: (empty)  
 
+####Comments:
+Возвращает список типов ролей для секции (админ, юзер и тд). Использовать эту, в случае когда суперюзер выбирает роль пользователя для раздела.
+
 ###Get global roles
 
 ####Request method:
@@ -41,3 +44,6 @@ admin_token
  response body: (empty)  
 * no permissions: response(403)  
  response body: (empty)  
+
+####Comments:
+Возвращает список типов глобальных ролей (суперюзер тд). Использовать в будущем, сейчас не надо
